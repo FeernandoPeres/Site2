@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegant - Serviços</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Menu de Navegação -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">✦</span>
+                <span class="logo-text">Elegant</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Início</a></li>
+                <li><a href="sobre.html" class="nav-link">Sobre</a></li>
+                <li><a href="servicos.html" class="nav-link active">Serviços</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfólio</a></li>
+                <li><a href="contato.html" class="nav-link">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Interno -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title">Nossos Serviços</h1>
+            <p class="page-subtitle">Soluções completas para o seu negócio digital</p>
+        </div>
+    </section>
+
+    <!-- Seção Serviços -->
+    <section class="services">
+        <div class="container">
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect x="8" y="8" width="32" height="32" rx="4" stroke="currentColor" stroke-width="2"/>
+                            <path d="M16 8v32M32 8v32M8 16h32M8 32h32" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Web Design</h3>
+                    <p class="service-description">Criação de interfaces modernas e responsivas que proporcionam experiências excepcionais aos usuários.</p>
+                    <ul class="service-features">
+                        <li>Design responsivo</li>
+                        <li>UI/UX otimizado</li>
+                        <li>Prototipação interativa</li>
+                        <li>Testes de usabilidade</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <path d="M12 20l12-12 12 12M12 28l12 12 12-12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="24" cy="24" r="4" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Desenvolvimento</h3>
+                    <p class="service-description">Implementação de soluções robustas e escaláveis com as tecnologias mais modernas do mercado.</p>
+                    <ul class="service-features">
+                        <li>Frontend & Backend</li>
+                        <li>APIs RESTful</li>
+                        <li>Integração de sistemas</li>
+                        <li>Otimização de performance</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2"/>
+                            <path d="M24 16v8l6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Branding</h3>
+                    <p class="service-description">Desenvolvimento de identidades visuais únicas que comunicam a essência da sua marca.</p>
+                    <ul class="service-features">
+                        <li>Logo e identidade visual</li>
+                        <li>Manual de marca</li>
+                        <li>Materiais gráficos</li>
+                        <li>Estratégia de marca</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <rect x="8" y="16" width="32" height="20" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M16 12v4M32 12v4M8 24h32" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">UI/UX Design</h3>
+                    <p class="service-description">Design de interfaces intuitivas focadas na experiência do usuário e usabilidade.</p>
+                    <ul class="service-features">
+                        <li>Pesquisa de usuários</li>
+                        <li>Wireframes e mockups</li>
+                        <li>Design systems</li>
+                        <li>Testes A/B</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <path d="M16 8h16a4 4 0 014 4v24a4 4 0 01-4 4H16a4 4 0 01-4-4V12a4 4 0 014-4z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M20 16h8M20 24h8M20 32h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Mobile Apps</h3>
+                    <p class="service-description">Desenvolvimento de aplicativos móveis nativos e híbridos para iOS e Android.</p>
+                    <ul class="service-features">
+                        <li>Apps nativos</li>
+                        <li>Apps híbridos</li>
+                        <li>Progressive Web Apps</li>
+                        <li>Publicação nas stores</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                            <path d="M8 24h32M24 8l-16 16 16 16M40 8L24 24l16 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Consultoria</h3>
+                    <p class="service-description">Orientação estratégica para transformação digital e otimização de processos.</p>
+                    <ul class="service-features">
+                        <li>Análise de negócio</li>
+                        <li>Estratégia digital</li>
+                        <li>Arquitetura de sistemas</li>
+                        <li>Treinamento de equipes</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">Pronto para começar seu projeto?</h2>
+            <p class="cta-text">Entre em contato e vamos transformar suas ideias em realidade</p>
+            <a href="contato.html" class="btn btn-primary btn-large">
+                <span>Fale Conosco</span>
+                <svg class="btn-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M4 10h12M12 6l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">✦</span>
+                    <span class="logo-text">Elegant</span>
+                </div>
+                <div class="footer-social">
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="18" cy="6" r="1" fill="currentColor"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Behance">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M15 6h6M12 18h6a3 3 0 000-6h-6v6zM2 6h6a3 3 0 010 6H2V6z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Elegant. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
